@@ -1,0 +1,533 @@
+{
+  "version": "1.0",
+  "units": "cm",
+  "exported_count": 25,
+  "failed": [],
+  "items": [
+    {
+      "component": "37-0281-DEF",
+      "group": "table",
+      "mesh_name": "37-0281-DEF",
+      "mesh_file": "37-0281-DEF.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "37-0059-DEF",
+      "group": "saddle",
+      "mesh_name": "37-0059-DEF",
+      "mesh_file": "37-0059-DEF.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "37-2091-DEF-4",
+      "group": "spindle_head",
+      "mesh_name": "37-2091-DEF-4",
+      "mesh_file": "37-2091-DEF-4.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "40T_Spindle_37-4212",
+      "group": "spindle_tool",
+      "mesh_name": "40T_Spindle_37-4212",
+      "mesh_file": "40T_Spindle_37-4212.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "HAAS-P-COOL",
+      "group": "coolant_nozzle",
+      "mesh_name": "HAAS-P-COOL",
+      "mesh_file": "HAAS-P-COOL.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "Column_New",
+      "group": "Column_New",
+      "mesh_name": "37-4938-DEF",
+      "mesh_file": "37-4938-DEF.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "VF2_01_Base",
+      "group": "base_castings",
+      "mesh_name": "VF2_01_Base",
+      "mesh_file": "VF2_01_Base.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "10000064525_defeature",
+      "group": "main_enclosure",
+      "mesh_name": "10000064525_defeature",
+      "mesh_file": "10000064525_defeature.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "10000095056_defeature",
+      "group": "main_enclosure",
+      "mesh_name": "10000095056_defeature",
+      "mesh_file": "10000095056_defeature.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "37-0400-DEF-main",
+      "group": "main_enclosure",
+      "mesh_name": "37-0400-DEF-main",
+      "mesh_file": "37-0400-DEF-main.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "37-0400-LEFT_DOOR",
+      "group": "doors",
+      "mesh_name": "37-0400-LEFT_DOOR",
+      "mesh_file": "37-0400-LEFT_DOOR.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "37-0400-RIGHT_DOOR",
+      "group": "doors",
+      "mesh_name": "37-0400-RIGHT_DOOR",
+      "mesh_file": "37-0400-RIGHT_DOOR.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "37-0400-SIDE_DOORS-main",
+      "group": "doors",
+      "mesh_name": "37-0400-SIDE_DOORS-main",
+      "mesh_file": "37-0400-SIDE_DOORS-main.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        -89.81
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "AIR-CABIN_CLOSED",
+      "group": "main_enclosure",
+      "mesh_name": "AIR-CABIN_CLOSED",
+      "mesh_file": "AIR-CABIN_CLOSED.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "CONV-HOLDER-VF-SM",
+      "group": "chip_conveyor",
+      "mesh_name": "CONV-HOLDER-VF-SM",
+      "mesh_file": "CONV-HOLDER-VF-SM.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "CONV-SHELF-VF-SM",
+      "group": "chip_conveyor",
+      "mesh_name": "CONV-SHELF-VF-SM",
+      "mesh_file": "CONV-SHELF-VF-SM.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "ENCLOSURE_EXHAUST_SYSTEM",
+      "group": "main_enclosure",
+      "mesh_name": "ENCLOSURE_EXHAUST_SYSTEM",
+      "mesh_file": "ENCLOSURE_EXHAUST_SYSTEM.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "37-3531-DEF",
+      "group": "tool_changer",
+      "mesh_name": "37-3531-DEF",
+      "mesh_file": "37-3531-DEF.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "37-3531-ARM-DEF_001",
+      "group": "tool_changer",
+      "mesh_name": "37-3531-ARM-DEF_001",
+      "mesh_file": "37-3531-ARM-DEF_001.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "ELECTIRCAL_CABINET_DOOR_CLOSED",
+      "group": "main_enclosure",
+      "mesh_name": "ELECTIRCAL_CABINET_DOOR_CLOSED",
+      "mesh_file": "ELECTIRCAL_CABINET_DOOR_CLOSED.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "Pendant_body",
+      "group": "pendant",
+      "mesh_name": "Pendant_body",
+      "mesh_file": "Pendant_body.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "Pendant_storage",
+      "group": "pendant",
+      "mesh_name": "Pendant_storage",
+      "mesh_file": "Pendant_storage.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "SM_RotaryBody",
+      "group": "trunnion",
+      "mesh_name": "TR_Body_Working_LowPoly",
+      "mesh_file": "TR_Body_Working_LowPoly.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "SM_Trunnion",
+      "group": "trunnion",
+      "mesh_name": "TR_Trunnion_Working_LowPoly",
+      "mesh_file": "TR_Trunnion_Working_LowPoly.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    },
+    {
+      "component": "SM_160mmPlatter",
+      "group": "trunnion",
+      "mesh_name": "160mm_Standard_Platter",
+      "mesh_file": "160mm_Standard_Platter.glb",
+      "ue_loc_cm": [
+        0.0,
+        0.0,
+        45.43
+      ],
+      "ue_rot_deg": [
+        90.0,
+        -0.0,
+        0.0
+      ],
+      "ue_scale": [
+        0.5635,
+        0.5635,
+        0.5635
+      ]
+    }
+  ]
+}

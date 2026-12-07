@@ -1,0 +1,16 @@
+# Haas VF-2TR CNC Digital Twin — Python Simulator & ML Dependencies
+# Python >= 3.13 (verified on Python 3.13.3)
+# Note: simulator/web_dashboard.py and the core Unreal streaming loop rely on
+# the Python standard library, while ML, signal processing, dataset, and
+# training utilities require the pinned third-party packages below.
+
+joblib==1.3.2
+matplotlib==3.11.2
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.6.1
+
+# Optional / Dev notes:
+# - The `unreal` module is provided internally by the Unreal Editor Python
+#   runtime and must not be installed via pip.
+# - Core CAD inspection (`tools/cad_inspect.py`) uses `numpy` from above.

@@ -1,0 +1,21 @@
+# Haas VF-2TR Digital Twin — Centralized Configuration
+# Precedence: CLI argument > Environment Variable > simulator/config.toml > Built-in Default
+# Supported Environment Variables:
+#   CNC_UNREAL_HOST, CNC_UNREAL_PORT, CNC_UNREAL_ACTOR_PATH,
+#   CNC_DASHBOARD_HOST, CNC_DASHBOARD_PORT, CNC_LOGS_DIR, CNC_MODELS_DIR
+
+[unreal]
+host = "127.0.0.1"
+port = 30010
+level_path = "/Game/L_CNC_Machine"
+actor_path = "/Game/L_CNC_Machine.L_CNC_Machine:PersistentLevel.BP_VF2TR_Machine_C_2"
+actor_prefix = "BP_VF2TR_Machine_C_"
+fallback_indices = [2, 0, 1, 3, 4, 5]
+
+[dashboard]
+host = "127.0.0.1"
+port = 8050
+
+[paths]
+logs_dir = "simulator/logs"
+models_dir = "simulator/models"

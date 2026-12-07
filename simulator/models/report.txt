@@ -1,0 +1,35 @@
+train: 15289 windows from 225 runs   test: 5057 windows from 75 runs (different runs)
+
+== 1. ANOMALY DETECTION (trained on healthy windows only) ==
+raw IsolationForest: AUROC 0.715   false alarms on healthy 10.0 %
+    detected worn_tool      47.2 %  (707 windows)
+    detected bearing_fault  42.6 %  (1623 windows)
+    detected coolant_fault  20.7 %  (1608 windows)
+residual (context-aware): AUROC 0.806   false alarms on healthy 20.6 %
+    detected worn_tool      77.8 %  (707 windows)
+    detected bearing_fault  69.1 %  (1623 windows)
+    detected coolant_fault  52.0 %  (1608 windows)
+
+== 2. FAULT CLASSIFIER ==
+accuracy on unseen runs: 81.2 %
+               precision    recall  f1-score   support
+
+      healthy      0.761     0.835     0.796      1119
+    worn_tool      0.717     0.878     0.790       707
+bearing_fault      0.832     0.763     0.796      1623
+coolant_fault      0.890     0.817     0.852      1608
+
+     accuracy                          0.812      5057
+    macro avg      0.800     0.823     0.808      5057
+ weighted avg      0.819     0.812     0.813      5057
+
+confusion matrix (rows = true, columns = predicted)
+                      healthy     worn_tool bearing_fault coolant_fault
+healthy                   934            89            80            16
+worn_tool                   3           621            81             2
+bearing_fault              85           156          1238           144
+coolant_fault             205             0            89          1314
+
+== 3. TOOL WEAR AND REMAINING LIFE ==
+tool wear:   MAE 0.0350 mm   R2 0.602   (test wear range 0.00..0.35 mm)
+tool life:   MAE 4.33 min  R2 0.781   (test range 0.0..77.1 min)

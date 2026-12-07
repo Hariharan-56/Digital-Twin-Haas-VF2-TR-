@@ -1,0 +1,35 @@
+{
+  "features": [
+    "material_steel",
+    "rpm",
+    "feed_mm_s",
+    "mrr_mm3_s",
+    "t_start",
+    "load_mean",
+    "load_std",
+    "load_max",
+    "vib_mean",
+    "vib_std",
+    "vib_max",
+    "temp_mean",
+    "temp_slope_c_s"
+  ],
+  "classes": [
+    "healthy",
+    "worn_tool",
+    "bearing_fault",
+    "coolant_fault"
+  ],
+  "raw_threshold": 0.5725431493207881,
+  "residual_threshold": 1.8431360554591916,
+  "sigma": {
+    "load_mean": 2.067785177313398,
+    "load_std": 2.532158840429115,
+    "load_max": 2.9517360933804824,
+    "vib_mean": 0.5386654327998484,
+    "vib_std": 0.04011080763871265,
+    "vib_max": 0.5956874816283981,
+    "temp_mean": 1.671936803155714,
+    "temp_slope_c_s": 0.11011013643339031
+  }
+}

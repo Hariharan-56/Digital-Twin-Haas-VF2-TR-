@@ -1,0 +1,40 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Runtime logs, temporary CSV outputs & local backups
+simulator/logs/*
+!simulator/logs/.gitkeep
+out.csv
+signals_out.csv
+simulator/*.csv
+*.log
+*.tmp
+_backup_env_*/
+
+# Large CAD STEP file
+Reference/CAD/*.STEP
+
+# Local scratch & one-off Unreal Editor helper scripts
+scratch/
+scratch_step_*.py
+script_step_*.py
+align_rotary_pivots.py
+
+# OS & editor cruft
+.DS_Store
+Thumbs.db
+
+# Unreal Engine generated & Content folders
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Content/
+*.uasset
+*.umap

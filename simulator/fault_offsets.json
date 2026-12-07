@@ -1,0 +1,158 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Haas VF-2TR Digital Twin Explode Offsets & Diagnostic Config",
+  "version": "1.0.0",
+  "units": "cm",
+  "coordinate_system": "Haas VF-2TR Unreal Engine Local Coordinates (local X: lateral right/left, local Y: vertical up, local Z: front/back)",
+  "animation": {
+    "explode_duration_s": 1.5,
+    "easing": "ease_in_out",
+    "camera_blend_s": 1.0,
+    "return_duration_s": 1.2
+  },
+  "materials": {
+    "critical_color_rgba": [0.95, 0.08, 0.05, 1.0],
+    "warning_color_rgba": [1.0, 0.78, 0.05, 1.0],
+    "nominal_color_rgba": [0.35, 0.37, 0.40, 1.0],
+    "pulse_hz": 2.0,
+    "emissive_min": 2.5,
+    "emissive_max": 8.0,
+    "dim_brightness": 0.25
+  },
+  "part_groups": {
+    "base_castings": {
+      "display_name": "Base Castings",
+      "components": ["VF2_01_Base"],
+      "static_meshes": ["VF2_01_Base"],
+      "direction": [0.0, 0.0, -1.0],
+      "distance_cm": 35.0,
+      "distance_mm": 350.0,
+      "camera_offset_cm": [0.0, 150.0, 250.0]
+    },
+    "saddle": {
+      "display_name": "Y-Axis Saddle",
+      "components": ["37-0059-DEF"],
+      "static_meshes": ["37-0059-DEF"],
+      "direction": [0.0, 1.0, 0.0],
+      "distance_cm": 45.0,
+      "distance_mm": 450.0,
+      "camera_offset_cm": [120.0, 140.0, 180.0]
+    },
+    "table": {
+      "display_name": "X-Axis Table",
+      "components": ["37-0281-DEF"],
+      "static_meshes": ["37-0281-DEF"],
+      "direction": [0.0, 1.0, 0.0],
+      "distance_cm": 70.0,
+      "distance_mm": 700.0,
+      "camera_offset_cm": [120.0, 120.0, 160.0]
+    },
+    "trunnion": {
+      "display_name": "TR160 Rotary Trunnion Assembly",
+      "components": ["SM_RotaryBody", "SM_Trunnion", "SM_160mmPlatter"],
+      "static_meshes": ["TR_Body_Working_LowPoly", "TR_Trunnion_Working_LowPoly", "160mm_Standard_Platter"],
+      "direction": [0.0, 1.0, 0.15],
+      "distance_cm": 95.0,
+      "distance_mm": 950.0,
+      "camera_offset_cm": [80.0, 100.0, 120.0]
+    },
+    "spindle_head": {
+      "display_name": "Z-Axis Spindle Head Housing",
+      "components": ["37-2091-DEF-4"],
+      "static_meshes": ["37-2091-DEF-4"],
+      "direction": [0.0, 0.0, 1.0],
+      "distance_cm": 65.0,
+      "distance_mm": 650.0,
+      "camera_offset_cm": [70.0, 90.0, 110.0]
+    },
+    "spindle_tool": {
+      "display_name": "40-Taper Spindle & Tooling Assembly",
+      "components": ["40T_Spindle_37-4212"],
+      "static_meshes": ["40T_Spindle_37-4212"],
+      "direction": [0.0, 0.25, 1.0],
+      "distance_cm": 90.0,
+      "distance_mm": 900.0,
+      "camera_offset_cm": [50.0, 70.0, 90.0]
+    },
+    "coolant_nozzle": {
+      "display_name": "Programmable Coolant Nozzle (P-COOL)",
+      "components": ["HAAS-P-COOL"],
+      "static_meshes": ["HAAS-P-COOL"],
+      "direction": [1.0, 0.2, 0.2],
+      "distance_cm": 55.0,
+      "distance_mm": 550.0,
+      "camera_offset_cm": [40.0, 60.0, 70.0]
+    },
+    "doors": {
+      "display_name": "Operator Enclosure Doors",
+      "components": ["37-0400-LEFT_DOOR", "37-0400-RIGHT_DOOR", "37-0400-SIDE_DOORS-main"],
+      "static_meshes": ["37-0400-LEFT_DOOR", "37-0400-RIGHT_DOOR", "37-0400-SIDE_DOORS-main"],
+      "direction": [0.0, 1.0, 0.1],
+      "distance_cm": 85.0,
+      "distance_mm": 850.0,
+      "camera_offset_cm": [0.0, 200.0, 150.0]
+    },
+    "main_enclosure": {
+      "display_name": "Main Sheetmetal Enclosure & Electrical Cabinets",
+      "components": [
+        "37-0400-DEF-main",
+        "AIR-CABIN_CLOSED",
+        "10000064525_defeature",
+        "ELECTIRCAL_CABINET_DOOR_CLOSED",
+        "10000095056_defeature",
+        "ENCLOSURE_EXHAUST_SYSTEM"
+      ],
+      "static_meshes": [
+        "37-0400-DEF-main",
+        "AIR-CABIN_CLOSED",
+        "10000064525_defeature",
+        "ELECTIRCAL_CABINET_DOOR_CLOSED",
+        "10000095056_defeature",
+        "ENCLOSURE_EXHAUST_SYSTEM"
+      ],
+      "direction": [0.0, -0.35, 1.0],
+      "distance_cm": 80.0,
+      "distance_mm": 800.0,
+      "camera_offset_cm": [0.0, -220.0, 200.0]
+    },
+    "pendant": {
+      "display_name": "CNC Operator Control Pendant",
+      "components": ["Pendant_body", "Pendant_storage"],
+      "static_meshes": ["Pendant_body", "Pendant_storage"],
+      "direction": [1.0, 0.2, 0.0],
+      "distance_cm": 75.0,
+      "distance_mm": 750.0,
+      "camera_offset_cm": [120.0, 120.0, 140.0]
+    },
+    "tool_changer": {
+      "display_name": "30-Pocket Side-Mount ATC",
+      "components": ["37-3531-DEF", "37-3531-ARM-DEF_001"],
+      "static_meshes": ["37-3531-DEF", "37-3531-ARM-DEF_001"],
+      "direction": [-1.0, 0.0, 0.1],
+      "distance_cm": 75.0,
+      "distance_mm": 750.0,
+      "camera_offset_cm": [-120.0, 100.0, 150.0]
+    },
+    "chip_conveyor": {
+      "display_name": "Chip Conveyor & Chute",
+      "components": ["CONV-HOLDER-VF-SM", "CONV-SHELF-VF-SM"],
+      "static_meshes": ["CONV-HOLDER-VF-SM", "CONV-SHELF-VF-SM"],
+      "direction": [-1.0, 0.25, -0.1],
+      "distance_cm": 65.0,
+      "distance_mm": 650.0,
+      "camera_offset_cm": [-130.0, 110.0, 80.0]
+    }
+  },
+  "stationary_meshes": [
+    "Column_New",
+    "37-4938-DEF",
+    "37-2104-DEF",
+    "37-3531-ARM-DEF",
+    "Coolant_FX"
+  ],
+  "unplaced_reference_meshes": [
+    "TR_Body_PositionTest",
+    "160mm_Standard_Platter_Corrected",
+    "250mm_Optional_Platter"
+  ]
+}
